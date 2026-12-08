@@ -7,11 +7,6 @@ This repository provides the MATLAB implementation of **MaSD**, an evolutionary 
 - **MaSD_GA**: a genetic algorithm based variant
 - **MaSD_DE**: a differential evolution based variant
 
-MaSD is designed around three tightly coupled stages:
-
-1. **Knowledge acquisition** via structural feature based task similarity analysis.
-2. **Knowledge transfer** via dual utilization of transfer evaluation, which dynamically builds a transfer reliability matrix.
-3. **Knowledge utilization** via two complementary inter task reproduction strategies: elite region projection and isotropic Gaussian model based sampling.
 
 The paper reports that the proposed framework achieves strong performance on the **CEC19** and **WCCI20** many task benchmark suites, and the two released variants are compared against representative GA based and DE based baselines under the same experimental setting.
 
